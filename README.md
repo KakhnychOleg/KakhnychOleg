@@ -57,31 +57,6 @@ I'm a full-stack engineer focused on the frontend. I design architecture, build 
 ![Webpack](https://img.shields.io/badge/Webpack-8DD6F9?style=flat-square&logo=webpack&logoColor=black)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
  
-### Experience
- 
-| Role | Company | Period |
-|---|---|---|
-| Full-Stack Engineer | Business Innovation Group | Aug 2024 – Present |
-| Full-Stack Engineer | WildWeb | Feb 2023 – Jun 2024 |
-| Frontend Developer | Southwest Star Inc. | Jun 2022 – Jan 2023 |
-| Frontend Developer | WEZOM | May 2021 – Jun 2022 |
- 
-### Selected commercial work
- 
-- **SoloDesk**: multilingual marketing website for a Swiss accounting SaaS (React, Astro, TypeScript)
-- **EZ Blockchain**: new website for a U.S. bitcoin-mining company, with a redesign, integrations with external services and animations
-- **E-learning platform** with subscriptions, role-based access and Stripe / WayForPay payments (WordPress, PHP, React)
-- **NVA Transportation**: multilingual corporate website for a U.S. freight carrier
-👉 More in my **[portfolio](https://portfolio-eight-chi-k8fglph1s7.vercel.app/)**
- 
-### Open-source & pet projects
- 
-| Project | Description | Stack |
-|---|---|---|
-| [Portfolio](https://github.com/KakhnychOleg/Portfolio) | Source code of my portfolio site | TypeScript |
-| [js-game](https://github.com/KakhnychOleg/js-game) | Modern take on the classic Snake game | JavaScript |
-| [Gutenberg-Accordion](https://github.com/KakhnychOleg/Gutenberg-Accordion) | Custom accordion block for the WordPress block editor | PHP, React |
- 
 ---
  
 <p align="center"><i>Open to interesting projects and collaborations. Reach out on <a href="https://www.linkedin.com/in/oleg-kakhnych">LinkedIn</a> or <a href="https://t.me/okay1301">Telegram</a>.</i></p>
